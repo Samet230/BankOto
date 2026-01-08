@@ -47,3 +47,11 @@ Thumbs.db
 # Python cache (for convert_to_pdf.py)
 __pycache__/
 *.pyc
+
+# Report files and documentation (private)
+BankaOto_Proje_Raporu.html
+BankaOto_Proje_Raporu.md
+NTP-Rapor-Dosyasi-Tam.txt
+convert_to_pdf.py
+firat_logo.png
+img_*.png
